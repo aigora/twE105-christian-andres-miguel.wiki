@@ -60,7 +60,7 @@ Ademas el precio de la lista sera igual al precio del articulo por la cantidad d
  ![](https://github.com/aigora/twE105-christian-andres-miguel/blob/master/images/fff1.png)   
 Tras iniciar sesión se vuelve a escribir el fichero 'usuarios' sustituyendo los puntos antiguos por los nuevos y dejando lo demás igual.
 Al registrar un usuario se escribe ese usuario en el fichero 'usuarios' con su correspondiente nombre,contraseña y puntos.
-Al ir a canjear puntos he introducir usuario contraseña; y comprar un regalo con puntos se volvera a escribir el fichero 'usuarios' el cual se modificarán los puntos de este usuario.
+Al ir a canjear puntos e introducir usuario contraseña; y comprar un regalo con puntos se volverá a escribir en el fichero 'usuarios' modificándose los puntos de este usuario.
 
  ![](https://github.com/aigora/twE105-christian-andres-miguel/blob/master/images/fich2.png)   
 
