@@ -36,18 +36,32 @@ Una vez hecho esto, deberá elegir una de las secciones indicadas, y seguidament
 ![](https://github.com/aigora/twE105-christian-andres-miguel/blob/master/images/wiki10.png)   
 ## Código:
 ### Funciones:  
-En 'libreria.c' estan situadas las funciones que seran utilizadas para realizar acciones varias.  
-Función printLista, nos permite imprimir una lista de productos de cada sección, introduciendo el vector de estructura de la sección y la cantidad de articulos de esa sección.
-Función printRegalos, nos permitira imprimir la lista de regalos, introduciendo el vector de estructura para los regalos y la cantidad de regalos.
-Función anadir_a_lista, es la que nos permite elegir un producto entre los que hay en la lista de cada sección, ademas te pedirá una cantidad de este y se guardara en una estructura llamada productos como ListaCompra y cada vez que se compre un articulo el puntero que apunta a ListaCompra se ira moviendo para ir agregando mas artículos a la lista. Ademas el precio de la lista sera igual al precio del articulo por la cantidad de este.
-Función precioTotal, utilizada para calcular el precio de la compra, la cual suma el precio de todos los productos que haya en ListaCompra, ademas de sumar el parking y restar el descuento en caso de existir. Además te pedira que pagues tu compra y te devolverá el cambio sobrante.
-Función puntos, usada para agregar puntos a los usuarios dependiendo del precio de su compra sin sumar parking ni restar descuento, los puntos dados irán tambien en función de el precio de la compra, se obtendrá mas puntos con compras superiores a 50 euros que con inferiores.
+En 'libreria.c' estan situadas las funciones que seran utilizadas para realizar acciones varias.    
+1. *Función printLista* , nos permite imprimir una lista de productos de cada sección, introduciendo el vector de estructura de la sección y la cantidad de articulos de esa sección.   
+(FOTO printlista)  fun1 
+2. *Función printRegalos*, nos permitirá imprimir la lista de regalos, introduciendo el vector de estructura para los regalos y la cantidad de regalos.   
+foto printRegalos   fun2
+3. *Función anadir_a_lista*, es la que nos permite elegir un producto entre los que hay en la lista de cada sección, además, te pedirá una cantidad de este y se guardará en una estructura llamada productos como *ListaCompra* y cada vez que se compre un articulo el puntero que apunta a *ListaCompra* se ira moviendo para ir agregando mas artículos a la lista.   
+ fun3
+Ademas el precio de la lista sera igual al precio del articulo por la cantidad de este.   
+
+
+4. Función *precioTotal*, utilizada para calcular el precio de la compra, la cual suma el precio de todos los productos que haya en ListaCompra, ademas de sumar el parking y restar el descuento en caso de existir.  Te pedira que pagues tu compra y te devolverá el cambio sobrante.  
+
+foto precioTot  fun 4
+
+5. Función *puntos*, usada para agregar puntos a los usuarios dependiendo del precio de su compra sin sumar parking ni restar descuento, los puntos dados irán también en función de el precio de la compra, se obtendrá mas puntos con compras superiores a 50 euros que con inferiores.   
+fun 5
 ### Ficheros:
-Uso de ficheros para leer los artículos existentes en los bloc de notas y pasarlos a un vector de estructuras,mientras una variable suma el numero de artículos en cada sección.
-Tras inicir sesión se vuelve a escribir el fichero 'usuarios' sustituyendo los puntos antiguos por los nuevos y dejando lo demás igual.
+* Hemos usado un fichero de texto para cada sección, con el fin de tener en cada uno los datos de los productos disponibles y si fuese necesario cambiarlos(por ejemplo el precio) o añadir alguno nuevo, no tener que tocar el código.  
+fich1  
+* El programa lee los artículos existentes en los bloc de notas y los pasa a un vector de estructuras, mientras una variable suma el numero de artículos en cada sección.   ç
+leefich
+fff1
+Tras iniciar sesión se vuelve a escribir el fichero 'usuarios' sustituyendo los puntos antiguos por los nuevos y dejando lo demás igual.
 Al registrar un usuario se escribe ese usuario en el fichero 'usuarios' con su correspondiente nombre,contraseña y puntos.
 Al ir a canjear puntos he introducir usuario contraseña; y comprar un regalo con puntos se volvera a escribir el fichero 'usuarios' el cual se modificarán los puntos de este usuario.
-
+fich2
 
 
 
