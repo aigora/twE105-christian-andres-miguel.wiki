@@ -33,4 +33,9 @@ Una vez hecho esto, deberá elegir una de las secciones indicadas, y seguidament
     * Muy sencillo, en la pregunta inicial solo tiene que indicar la letra 'p', (de puntos) y se le llevará a la tienda de regalos.  
 ![](https://github.com/aigora/twE105-christian-andres-miguel/blob/master/images/wiki9.png)
     * Debe identificarse con el nombre de usuario y contraseña, y después elegir el regalo que quiera (siempre que disponga de puntos suficientes).   
-![](https://github.com/aigora/twE105-christian-andres-miguel/blob/master/images/wiki10.png)
+![](https://github.com/aigora/twE105-christian-andres-miguel/blob/master/images/wiki10.png)   
+## Código:
+### Funciones:  
+
+
+
